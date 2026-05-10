@@ -1,0 +1,12 @@
+# Ignore the 24GB dataset
+RF_predcited_RZSM_1981_2024.nc
+
+# Ignore Python environments and cache
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Ignore PDF and other scripts (as per user request to keep only ipynb and 5yr dataset)
+report .pdf
+extract_5yr.py
